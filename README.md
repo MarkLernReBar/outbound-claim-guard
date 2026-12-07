@@ -9,6 +9,8 @@
 ![Deps: stdlib only](https://img.shields.io/badge/deps-stdlib%20only-brightgreen)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
+![outbound-claim-guard terminal walkthrough](assets/demo.gif)
+
 ## Why standard approaches break
 
 Prompt reminders and loose regex filters fail open on phrasing variations, launder fabricated figures through date heuristics, and let copy edits inherit stale approvals.
